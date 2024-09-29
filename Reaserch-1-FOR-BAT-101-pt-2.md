@@ -1,0 +1,2 @@
+https://docs.google.com/spreadsheets/d/1gLeVAfayxAM2D8ttsovDZDny_XPNcaxE/edit?usp=sharing&ouid=111369482081953809425&rtpof=true&sd=true
+Most of the websites worked but they some could not find any of the data that was in the spreadsheet which kinda sucked. Overall very sucessful.
